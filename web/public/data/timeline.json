@@ -1,25 +1,5 @@
 [
   {
-    "generation": 43,
-    "year": 430,
-    "events": [
-      {
-        "id": "g42-cold-period-41",
-        "year": 424,
-        "type": "cold-period",
-        "importance": 6,
-        "title": "cold period at cell 1318",
-        "description": "A deterministic cold-period altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          1318
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      }
-    ]
-  },
-  {
     "generation": 44,
     "year": 440,
     "events": [
@@ -1792,6 +1772,11 @@
   {
     "generation": 142,
     "year": 1420,
+    "events": []
+  },
+  {
+    "generation": 143,
+    "year": 1430,
     "events": []
   }
 ]
