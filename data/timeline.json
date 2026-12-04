@@ -1,39 +1,5 @@
 [
   {
-    "generation": 46,
-    "year": 460,
-    "events": [
-      {
-        "id": "g45-wildfire-44",
-        "year": 451,
-        "type": "wildfire",
-        "importance": 6,
-        "title": "wildfire at cell 1467",
-        "description": "A deterministic wildfire altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          1467
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      },
-      {
-        "id": "g45-drought-44",
-        "year": 457,
-        "type": "drought",
-        "importance": 6,
-        "title": "drought at cell 723",
-        "description": "A deterministic drought altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          723
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      }
-    ]
-  },
-  {
     "generation": 47,
     "year": 470,
     "events": [
@@ -1777,5 +1743,53 @@
     "generation": 145,
     "year": 1450,
     "events": []
+  },
+  {
+    "generation": 146,
+    "year": 1460,
+    "events": [
+      {
+        "id": "g145-wildfire-131",
+        "year": 1454,
+        "type": "wildfire",
+        "importance": 6,
+        "title": "wildfire at cell 384",
+        "description": "A deterministic wildfire altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          384
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g145-wildfire-131",
+        "year": 1457,
+        "type": "wildfire",
+        "importance": 6,
+        "title": "wildfire at cell 786",
+        "description": "A deterministic wildfire altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          786
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g145-heatwave-131",
+        "year": 1460,
+        "type": "heatwave",
+        "importance": 6,
+        "title": "heatwave at cell 1703",
+        "description": "A deterministic heatwave altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1703
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
   }
 ]
