@@ -1,25 +1,5 @@
 [
   {
-    "generation": 50,
-    "year": 500,
-    "events": [
-      {
-        "id": "g49-flood-50",
-        "year": 493,
-        "type": "flood",
-        "importance": 6,
-        "title": "flood at cell 819",
-        "description": "A deterministic flood altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          819
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      }
-    ]
-  },
-  {
     "generation": 51,
     "year": 510,
     "events": [
@@ -1742,6 +1722,40 @@
         "speciesIds": [],
         "regionIds": [
           2026
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "generation": 150,
+    "year": 1500,
+    "events": [
+      {
+        "id": "g149-drought-135",
+        "year": 1492,
+        "type": "drought",
+        "importance": 6,
+        "title": "drought at cell 1879",
+        "description": "A deterministic drought altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1879
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g149-cold-period-135",
+        "year": 1499,
+        "type": "cold-period",
+        "importance": 6,
+        "title": "cold period at cell 337",
+        "description": "A deterministic cold-period altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          337
         ],
         "civilisationIds": [],
         "metadata": {}
