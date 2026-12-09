@@ -1,25 +1,5 @@
 [
   {
-    "generation": 51,
-    "year": 510,
-    "events": [
-      {
-        "id": "g50-drought-51",
-        "year": 503,
-        "type": "drought",
-        "importance": 6,
-        "title": "drought at cell 840",
-        "description": "A deterministic drought altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          840
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      }
-    ]
-  },
-  {
     "generation": 52,
     "year": 520,
     "events": []
@@ -1756,6 +1736,40 @@
         "speciesIds": [],
         "regionIds": [
           337
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "generation": 151,
+    "year": 1510,
+    "events": [
+      {
+        "id": "g150-wildfire-137",
+        "year": 1501,
+        "type": "wildfire",
+        "importance": 6,
+        "title": "wildfire at cell 813",
+        "description": "A deterministic wildfire altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          813
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g150-wildfire-137",
+        "year": 1509,
+        "type": "wildfire",
+        "importance": 6,
+        "title": "wildfire at cell 1543",
+        "description": "A deterministic wildfire altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1543
         ],
         "civilisationIds": [],
         "metadata": {}
