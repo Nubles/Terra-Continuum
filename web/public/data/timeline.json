@@ -1,10 +1,5 @@
 [
   {
-    "generation": 54,
-    "year": 540,
-    "events": []
-  },
-  {
     "generation": 55,
     "year": 550,
     "events": [
@@ -1760,5 +1755,25 @@
     "generation": 153,
     "year": 1530,
     "events": []
+  },
+  {
+    "generation": 154,
+    "year": 1540,
+    "events": [
+      {
+        "id": "g153-heatwave-139",
+        "year": 1532,
+        "type": "heatwave",
+        "importance": 6,
+        "title": "heatwave at cell 1072",
+        "description": "A deterministic heatwave altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1072
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
   }
 ]
