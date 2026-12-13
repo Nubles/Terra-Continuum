@@ -1,25 +1,5 @@
 [
   {
-    "generation": 55,
-    "year": 550,
-    "events": [
-      {
-        "id": "g54-cold-period-53",
-        "year": 545,
-        "type": "cold-period",
-        "importance": 6,
-        "title": "cold period at cell 1652",
-        "description": "A deterministic cold-period altered local climate and resources.",
-        "speciesIds": [],
-        "regionIds": [
-          1652
-        ],
-        "civilisationIds": [],
-        "metadata": {}
-      }
-    ]
-  },
-  {
     "generation": 56,
     "year": 560,
     "events": [
@@ -1770,6 +1750,26 @@
         "speciesIds": [],
         "regionIds": [
           1072
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "generation": 155,
+    "year": 1550,
+    "events": [
+      {
+        "id": "g154-heatwave-140",
+        "year": 1549,
+        "type": "heatwave",
+        "importance": 6,
+        "title": "heatwave at cell 166",
+        "description": "A deterministic heatwave altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          166
         ],
         "civilisationIds": [],
         "metadata": {}
