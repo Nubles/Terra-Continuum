@@ -1,10 +1,5 @@
 [
   {
-    "generation": 60,
-    "year": 600,
-    "events": []
-  },
-  {
     "generation": 61,
     "year": 610,
     "events": []
@@ -1769,6 +1764,26 @@
         "speciesIds": [],
         "regionIds": [
           1417
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "generation": 160,
+    "year": 1600,
+    "events": [
+      {
+        "id": "g159-wildfire-143",
+        "year": 1594,
+        "type": "wildfire",
+        "importance": 6,
+        "title": "wildfire at cell 1726",
+        "description": "A deterministic wildfire altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1726
         ],
         "civilisationIds": [],
         "metadata": {}
