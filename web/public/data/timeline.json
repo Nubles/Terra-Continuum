@@ -1,10 +1,5 @@
 [
   {
-    "generation": 61,
-    "year": 610,
-    "events": []
-  },
-  {
     "generation": 62,
     "year": 620,
     "events": [
@@ -1784,6 +1779,40 @@
         "speciesIds": [],
         "regionIds": [
           1726
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "generation": 161,
+    "year": 1610,
+    "events": [
+      {
+        "id": "g160-drought-144",
+        "year": 1607,
+        "type": "drought",
+        "importance": 6,
+        "title": "drought at cell 419",
+        "description": "A deterministic drought altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          419
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g160-heatwave-144",
+        "year": 1608,
+        "type": "heatwave",
+        "importance": 6,
+        "title": "heatwave at cell 603",
+        "description": "A deterministic heatwave altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          603
         ],
         "civilisationIds": [],
         "metadata": {}
