@@ -1,10 +1,5 @@
 [
   {
-    "generation": 64,
-    "year": 640,
-    "events": []
-  },
-  {
     "generation": 65,
     "year": 650,
     "events": []
@@ -1788,5 +1783,39 @@
     "generation": 163,
     "year": 1630,
     "events": []
+  },
+  {
+    "generation": 164,
+    "year": 1640,
+    "events": [
+      {
+        "id": "g163-cold-period-146",
+        "year": 1634,
+        "type": "cold-period",
+        "importance": 6,
+        "title": "cold period at cell 1589",
+        "description": "A deterministic cold-period altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          1589
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      },
+      {
+        "id": "g163-drought-146",
+        "year": 1640,
+        "type": "drought",
+        "importance": 6,
+        "title": "drought at cell 910",
+        "description": "A deterministic drought altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          910
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
   }
 ]
