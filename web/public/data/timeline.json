@@ -1,10 +1,5 @@
 [
   {
-    "generation": 66,
-    "year": 660,
-    "events": []
-  },
-  {
     "generation": 67,
     "year": 670,
     "events": [
@@ -1817,5 +1812,25 @@
     "generation": 165,
     "year": 1650,
     "events": []
+  },
+  {
+    "generation": 166,
+    "year": 1660,
+    "events": [
+      {
+        "id": "g165-heatwave-148",
+        "year": 1654,
+        "type": "heatwave",
+        "importance": 6,
+        "title": "heatwave at cell 419",
+        "description": "A deterministic heatwave altered local climate and resources.",
+        "speciesIds": [],
+        "regionIds": [
+          419
+        ],
+        "civilisationIds": [],
+        "metadata": {}
+      }
+    ]
   }
 ]
